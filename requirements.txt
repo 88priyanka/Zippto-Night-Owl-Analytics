@@ -1,0 +1,9 @@
+numpy
+pandas
+streamlit
+plotly
+scipy
+statsmodels
+duckdb
+matplotlib
+seaborn
